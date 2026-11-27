@@ -1,6 +1,6 @@
-**English** | [Русский](./README.ru.md)
+**English** | [Russian](./README.ru.md)
 
-# Mikalai (Nick) Kanoplich
+# Mikalai Kanoplich
 
 **Independent Software Engineer**  
 Full-Stack Development · DevOps · AI & Business Automation
